@@ -11,4 +11,6 @@ https://docs.travis-ci.com/user/reference/osx/#using-os-x
 
 [Video 2](https://youtu.be/H34i90pFZ4Q)
 
+[Copy of Bob's paper](https://github.com/mchirico/mchirico.github.io/blob/master/p/DIP.pdf) 
+
 
